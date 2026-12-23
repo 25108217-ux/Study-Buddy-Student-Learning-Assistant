@@ -1,4 +1,4 @@
-# Mudasir — Backend & Integration
+# Tariq — Backend & Integration
 
 ## Responsibility
 - `server.py`: local HTTP server and JSON API routes (`/api/demo`, `/api/search`, `/api/sort`).
