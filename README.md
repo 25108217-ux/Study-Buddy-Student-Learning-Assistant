@@ -1,11 +1,10 @@
-# Tariq — Frontend UI (HTML & CSS)
+# Laiba — Frontend Interaction (JavaScript)
 
 ## Responsibility
-- `static/index.html`: page structure, navigation, dashboard, study-question, quiz, flashcard, search, score and DSA lab sections.
-- `static/style.css`: responsive visual design, layout, colors, cards, buttons and responsive styling.
+- `static/app.js`: navigation, study-topic rendering, quiz flow and scoring, flashcard interactions, search requests, DSA explorer, sorting requests, and browser-local quiz history.
 
 ## Integration contract
-Keep all element IDs and `data-page` / `data-go` attributes used by `static/app.js`. The JavaScript file is supplied by Laiba. Do not rename IDs without coordinating with Laiba.
+This script expects the element IDs and data attributes defined in `static/index.html` (Tariq's portion). API requests use `/api/demo`, `/api/search`, and `/api/sort`, which are provided by Mudasir's backend. Keep these endpoint paths and parameter names in sync.
 
 ## GitHub upload
-Copy the contents of this ZIP into the repository root, preserving the `static/` and `contributions/Tariq/` paths.
+Copy the contents of this ZIP into the repository root, preserving the `static/` and `contributions/Laiba/` paths.
