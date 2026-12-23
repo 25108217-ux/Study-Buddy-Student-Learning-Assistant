@@ -1,17 +1,11 @@
-# mudasir — Backend & Integration
+# Tariq — Frontend UI (HTML & CSS)
 
 ## Responsibility
-- `server.py`: local HTTP server and JSON API routes (`/api/demo`, `/api/search`, `/api/sort`).
-- `cpp/studybuddy.cpp`: C++17 engine for DSA explanations/search/sorting operations.
-- `run_studybuddy.py`: one-command startup, optional C++ compilation, fallback mode and browser launch.
-- `start.bat`, `start.ps1`, `start.sh`: platform launch helpers.
-- `.vscode/tasks.json`, `.vscode/launch.json`: VS Code task/debug configuration.
-- Root `README.md` and `.gitignore`: project setup and repository instructions.
+- `static/index.html`: page structure, navigation, dashboard, study-question, quiz, flashcard, search, score and DSA lab sections.
+- `static/style.css`: responsive visual design, layout, colors, cards, buttons and responsive styling.
 
 ## Integration contract
-The server serves the `static/` directory. It expects `static/index.html`, `static/style.css`, and `static/app.js` from Tariq and Laiba. It exposes `/api/demo`, `/api/search`, and `/api/sort` for the frontend.
+Keep all element IDs and `data-page` / `data-go` attributes used by `static/app.js`. The JavaScript file is supplied by Laiba. Do not rename IDs without coordinating with Laiba.
 
-## Run and verify
-From the repository root, run `python run_studybuddy.py`. Python 3.9+ is required. A C++17 compiler is optional; without it, the backend uses its Python fallback.
-
-
+## GitHub upload
+Copy the contents of this ZIP into the repository root, preserving the `static/` and `contributions/Tariq/` paths.
