@@ -9,3 +9,5 @@ This script expects the element IDs and data attributes defined in `static/index
 
 ## GitHub upload
 Copy the contents of this ZIP into the repository root, preserving the `static/` and `contributions/Laiba/` paths.
+Upload this ZIP's contents first, preserving all root paths. Mudasir and Laiba then add their respective `static/` files and contribution README files.
+Copy the contents of this ZIP into the repository root, preserving the `static/` and `contributions/Tariq/` paths.

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.exe
+/cpp/studybuddy
+.vscode/.ropeproject/
+.DS_Store
