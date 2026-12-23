@@ -2,6 +2,7 @@
 
 ## Responsibility
 - `static/app.js`: navigation, study-topic rendering, quiz flow and scoring, flashcard interactions, search requests, DSA explorer, sorting requests, and browser-local quiz history.
+- Project Proposal
 
 ## Integration contract
 This script expects the element IDs and data attributes defined in `static/index.html` (Tariq's portion). API requests use `/api/demo`, `/api/search`, and `/api/sort`, which are provided by Mudasir's backend. Keep these endpoint paths and parameter names in sync.
