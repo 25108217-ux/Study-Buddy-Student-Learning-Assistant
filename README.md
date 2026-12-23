@@ -1,4 +1,4 @@
-# Tariq — Backend & Integration
+# mudasir — Backend & Integration
 
 ## Responsibility
 - `server.py`: local HTTP server and JSON API routes (`/api/demo`, `/api/search`, `/api/sort`).
@@ -14,5 +14,4 @@ The server serves the `static/` directory. It expects `static/index.html`, `stat
 ## Run and verify
 From the repository root, run `python run_studybuddy.py`. Python 3.9+ is required. A C++17 compiler is optional; without it, the backend uses its Python fallback.
 
-## GitHub upload
-Upload this ZIP's contents first, preserving all root paths. Tariq and Laiba then add their respective `static/` files and contribution README files.
+
