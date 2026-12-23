@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start StudyBuddy",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_studybuddy.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
